@@ -39,7 +39,6 @@ I'm particularly interested in understanding how game systems work under the hoo
 * GitHub
 * Visual Studio Code
 * Unity 6.3
-* 
 ---
 
 🚀 Featured Projects
