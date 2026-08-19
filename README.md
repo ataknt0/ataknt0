@@ -1,44 +1,77 @@
-Ata
+# 👋 Hey, I'm Ata
 
-Unity Game Developer · Gameplay Programmer
+### 🎮 Unity Game Developer · Gameplay Programmer
 
-I build gameplay systems and interactive experiences with Unity and C#.
+I build **games, gameplay systems, and interactive experiences** with **Unity & C#**.
 
-My main focus is writing clean, maintainable gameplay code and understanding the systems behind games rather than relying on pre-built solutions.
+I'm particularly interested in understanding how game systems work under the hood and building them in a clean, scalable way.
 
-Focus
-Gameplay Programming
-Unity Systems & Architecture
-Multiplayer Development
-Game State & Interaction Systems
-Performance & Code Quality
-Technologies
+---
 
-Languages
-C#
+## 🧠 What I Do
 
-Game Development
-Unity · Netcode for GameObjects · Unity Relay
+🎮 **Gameplay Programming**
+⚙️ **Game Systems & Architecture**
+🌐 **Multiplayer Development**
+🚀 **Performance & Code Quality**
 
-Tools
-Git · GitHub
+---
 
-Selected Projects
-Multiplayer Game Prototype
+## 🛠️ Tech Stack
 
-A Unity multiplayer prototype focused on networking fundamentals and real-time gameplay.
+### 🎯 Game Development
 
-Tech: Unity · C# · Netcode for GameObjects · Unity Relay
+* Unity
+* C#
+* Netcode for GameObjects
 
-Shooter Game
+### 🔧 Tools
+
+* Git
+* GitHub
+* Visual Studio Code
+
+---
+
+## 🚀 Featured Projects
+
+### 🌐 Multiplayer Game Prototype
+
+A Unity multiplayer prototype focused on learning and implementing real-time networking.
+
+**Tech:** `Unity` · `C#` · `Netcode for GameObjects` · `Unity Relay`
+
+---
+
+### 🔫 Shooter Game
 
 A first-person shooter prototype focused on gameplay programming and core FPS mechanics.
 
-Tech: Unity · C#
+**Tech:** `Unity` · `C#`
 
-Currently Working On
+---
 
-Building small-scale Unity projects to improve gameplay programming, multiplayer architecture, and scalable game systems.
+## 🔭 Currently Working On
 
-Links
+🎮 Building small-scale Unity projects
+⚙️ Improving gameplay architecture
+🌐 Learning deeper multiplayer systems
+🧠 Developing cleaner and more scalable C# code
 
+---
+
+## 📚 Learning
+
+> Continuously improving my understanding of game programming, software architecture, networking and performance.
+
+---
+
+## 🌐 Find Me
+
+🎨 **Portfolio:** [ataknt.itch.io](https://ataknt.itch.io/)
+
+💻 **GitHub:** [github.com/ataknt0](https://github.com/ataknt0)
+
+---
+
+### 🎮 Build. Learn. Iterate.
