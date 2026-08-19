@@ -1,16 +1,44 @@
-## Hi there 👋
+Ata
 
-<!--
-**ataknt0/ataknt0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Unity Game Developer · Gameplay Programmer
 
-Here are some ideas to get you started:
+I build gameplay systems and interactive experiences with Unity and C#.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main focus is writing clean, maintainable gameplay code and understanding the systems behind games rather than relying on pre-built solutions.
+
+Focus
+Gameplay Programming
+Unity Systems & Architecture
+Multiplayer Development
+Game State & Interaction Systems
+Performance & Code Quality
+Technologies
+
+Languages
+C#
+
+Game Development
+Unity · Netcode for GameObjects · Unity Relay
+
+Tools
+Git · GitHub
+
+Selected Projects
+Multiplayer Game Prototype
+
+A Unity multiplayer prototype focused on networking fundamentals and real-time gameplay.
+
+Tech: Unity · C# · Netcode for GameObjects · Unity Relay
+
+Shooter Game
+
+A first-person shooter prototype focused on gameplay programming and core FPS mechanics.
+
+Tech: Unity · C#
+
+Currently Working On
+
+Building small-scale Unity projects to improve gameplay programming, multiplayer architecture, and scalable game systems.
+
+Links
+
