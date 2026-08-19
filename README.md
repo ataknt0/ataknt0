@@ -61,12 +61,6 @@ A Unity multiplayer prototype focused on learning and implementing real-time net
 
 ---
 
-## 📚 Learning
-
-> Continuously improving my understanding of game programming, software architecture, networking and performance.
-
----
-
 ## 🌐 Find Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=itchdotio&logoColor=white)](https://ataknt.itch.io/)
@@ -74,5 +68,3 @@ A Unity multiplayer prototype focused on learning and implementing real-time net
 [![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ataknt15@gmail.com)
 
 ---
-
-### 🎮 Build. Learn. Iterate.
