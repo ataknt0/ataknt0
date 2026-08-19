@@ -8,11 +8,19 @@ I'm particularly interested in understanding how game systems work under the hoo
 
 ---
 
+## 🧑‍💻 Languages & Technologies
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="50" height="50" alt="C#" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" width="50" height="50" alt="Unity" />
+</p>
+
+---
+
 ## 🧠 What I Do
 
 🎮 **Gameplay Programming**
 ⚙️ **Game Systems & Architecture**
-🌐 **Multiplayer Development**
 🚀 **Performance & Code Quality**
 
 ---
@@ -30,24 +38,18 @@ I'm particularly interested in understanding how game systems work under the hoo
 * Git
 * GitHub
 * Visual Studio Code
-
+* Unity 6.3
+* 
 ---
 
-## 🚀 Featured Projects
+🚀 Featured Projects
+---
 
 ### 🌐 Multiplayer Game Prototype
 
 A Unity multiplayer prototype focused on learning and implementing real-time networking.
 
 **Tech:** `Unity` · `C#` · `Netcode for GameObjects` · `Unity Relay`
-
----
-
-### 🔫 Shooter Game
-
-A first-person shooter prototype focused on gameplay programming and core FPS mechanics.
-
-**Tech:** `Unity` · `C#`
 
 ---
 
@@ -68,9 +70,9 @@ A first-person shooter prototype focused on gameplay programming and core FPS me
 
 ## 🌐 Find Me
 
-🎨 **Portfolio:** [ataknt.itch.io](https://ataknt.itch.io/)
-
-💻 **GitHub:** [github.com/ataknt0](https://github.com/ataknt0)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=itchdotio&logoColor=white)](https://ataknt.itch.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ataknt0)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ataknt15@gmail.com)
 
 ---
 
