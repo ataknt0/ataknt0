@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Ata
 
-### 🎮 Unity Game Developer · Gameplay Programmer
+###  Unity Game Developer · Gameplay Programmer
 
 I build **games, gameplay systems, and interactive experiences** with **Unity & C#**.
 
@@ -17,7 +17,7 @@ I'm particularly interested in understanding how game systems work under the hoo
 
 ---
 
-## 🧠 What I Do
+##  What I Do
 
 🎮 **Gameplay Programming**
 ⚙️ **Game Systems & Architecture**
@@ -41,23 +41,12 @@ I'm particularly interested in understanding how game systems work under the hoo
 * Unity 6.3
 ---
 
-🚀 Featured Projects
----
+##  Currently Working On
 
-### 🌐 Multiplayer Game Prototype
-
-A Unity multiplayer prototype focused on learning and implementing real-time networking.
-
-**Tech:** `Unity` · `C#` · `Netcode for GameObjects` · `Unity Relay`
-
----
-
-## 🔭 Currently Working On
-
-🎮 Building small-scale Unity projects
-⚙️ Improving gameplay architecture
-🌐 Learning deeper multiplayer systems
-🧠 Developing cleaner and more scalable C# code
+* Building small-scale Unity projects
+* Improving gameplay architecture
+* Learning deeper multiplayer systems
+* Developing cleaner and more scalable C# code
 
 ---
 
