@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Ata
+#  Hey, I'm Ata
 
 ###  Unity Game Developer · Gameplay Programmer
 
@@ -8,7 +8,7 @@ I'm particularly interested in understanding how game systems work under the hoo
 
 ---
 
-## 🧑‍💻 Languages & Technologies
+##  Languages & Technologies
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="100" height="100" alt="C#" />
@@ -19,21 +19,21 @@ I'm particularly interested in understanding how game systems work under the hoo
 
 ##  What I Do
 
-🎮 **Gameplay Programming**
-⚙️ **Game Systems & Architecture**
-🚀 **Performance & Code Quality**
+**Gameplay Programming**
+**Game Systems & Architecture**
+**Performance & Code Quality**
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-### 🎯 Game Development
+###  Game Development
 
 * Unity
 * C#
 * Netcode for GameObjects
 
-### 🔧 Tools
+###  Tools
 
 * Git
 * GitHub
@@ -50,7 +50,7 @@ I'm particularly interested in understanding how game systems work under the hoo
 
 ---
 
-## 🌐 Find Me
+##  Find Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=itchdotio&logoColor=white)](https://ataknt.itch.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ataknt0)
